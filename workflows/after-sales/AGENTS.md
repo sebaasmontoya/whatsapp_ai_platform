@@ -1,0 +1,2 @@
+# Posventa (WF23–24)
+Responsable automation_integrations. BR09/12, C03/05. Queja/reclamación con datos mínimos y responsable; seguimiento autorizado. Estado de pedido solo por acción autenticada de empleado, referencia y destinatario comprobados; no integración Softop. Plantilla cuando corresponda, idempotencia, sin encuesta ni reseña. Pruebas actor inválido, doble acción, pedido no confirmado, baja y separación de tenants.

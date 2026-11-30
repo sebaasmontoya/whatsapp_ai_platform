@@ -1,0 +1,2 @@
+# CRM, seguimientos y atribución (WF12–14/WF18/WF25)
+Responsable automation_integrations. C04/C05, BR08/10/14. Lead por contacto/oportunidad, intención basada en evidencia, nunca inferir salud. Estados auditados; won solo empleado. Seguimientos configurables cancelados al responder, comprar, rechazar o baja; revalidar permiso, ventana/plantilla, modo humano, idempotencia y horario. Atribuir anuncio solo si metadata real; unknown si ausente. Sin reportes ni motivos de pérdida. Pruebas transición, eventos repetidos y cancelación.

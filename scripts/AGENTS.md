@@ -1,0 +1,2 @@
+# Automatización operativa
+setup/backup: platform_data; import-workflows: automation_integrations. Asignación por rutas exclusivas. Scripts reproducibles, idempotentes, seguros, con dry-run cuando efectos relevantes; nunca imprimir secretos ni activar producción. Windows/PowerShell o shell compatible documentado, sin asumir privilegios. Importar subworkflows y resolver referencias; validar versión y exportar sin datos sensibles. Probar código de salida, fallos y reejecución. No borrar volúmenes ni backups sin autorización.

@@ -1,0 +1,7 @@
+http://:8080 {
+    reverse_proxy n8n:5678
+}
+
+http://:8081 {
+    reverse_proxy chatwoot:3000
+}

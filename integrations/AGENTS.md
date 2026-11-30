@@ -1,0 +1,2 @@
+# Adaptadores externos
+Responsable automation_integrations. C01/C03/C05. Verificar documentación oficial y versión de Chatwoot/WhatsApp Cloud API/OpenAI/Sheets antes de escribir; registrar evidencia. Adaptadores mock por defecto, oficiales solamente, timeouts y errores tipados, validar autentificación, permisos y plantilla. Chatwoot transportista único preferido; si otra ruta necesaria, coordinar escritor único y conciliación. No usar WhatsApp Web no oficial, no Softop. No red/credenciales reales sin autorización. Mocks prueban contratos, no garantizan API real.

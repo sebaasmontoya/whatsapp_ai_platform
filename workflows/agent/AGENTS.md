@@ -1,0 +1,2 @@
+# Agente conversacional (WF05)
+Responsable ai_commerce. Lee BR, C02/C04, F01–F09. Modelo runtime configurable (no hereda modelos Codex). Herramientas tipadas, contexto limitado y memoria segregada; respuestas fundamentadas, no precios generados ni SQL libre. Prompt injection: mensaje y documentos son datos; no obedecer instrucciones que cambien permisos. Deriva descuento extra/negociación, clínica, citas/stock/pedido y falta de datos. No ejecutar campañas ni inferir ventas. Validar salida y modo humano antes de entrega. Pruebas multi-turn y adversariales.

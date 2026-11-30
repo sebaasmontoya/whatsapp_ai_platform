@@ -1,0 +1,2 @@
+# Conocimiento y sincronización (WF06/WF26)
+Responsable ai_commerce; adaptador Sheets pertenece a integrations. Solo información empresarial aprobada, vigencias/sedes y búsquedas parametrizadas. Staging valida dataset completo, versión y checksum; publicación atómica, conserva última versión válida y marca antigüedad; no PII en Sheets. F03/F18, C02/C05. Pruebas fila inválida, versión incompleta y cruces de sede.

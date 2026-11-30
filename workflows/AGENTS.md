@@ -1,0 +1,2 @@
+# Workflows n8n
+Lee CONTRACTS, CONVENTIONS, mapa WF en ARCHITECTURE. JSON importable, nodos/typeVersion comprobados, referencias lógicas y credenciales por configuración; inicialmente inactivos. Usar nodos nativos y Code node JS determinista donde aporte; no código monolítico ni duplicar reglas. Entrada/salida estable, validar schema, errores normalizados y trace_id. Efectos externos por adaptador/outbox; sin red real en tests. No asumir que JSON válido se ejecuta. Sigue AGENTS del submódulo y tests asignados.

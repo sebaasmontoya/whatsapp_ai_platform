@@ -1,0 +1,2 @@
+# Atención humana (WF15–17)
+Responsable automation_integrations. BR04/09, C04/05. Pausa inmediata HANDOFF_PENDING, nota interna mínima con quote_id, asignación por sede/horario/carga y fallback cola. No prometer disponibilidad. Verificar actor al reactivar, auditar y controlar revisión para no doble respuesta. En error mantener pausa y alertar. Pruebas handoff repetido, mensaje simultáneo humano/bot, fuera de horario y usuario no autorizado.

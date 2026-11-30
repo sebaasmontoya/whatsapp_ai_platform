@@ -1,0 +1,21 @@
+# Proyecto local confiable; verificar versión/entitlements en el arranque.
+model = "gpt-6.2-sol"
+model_reasoning_effort = "medium"
+approval_policy = "on-request"
+sandbox_mode = "workspace-write"
+project_doc_max_bytes = 32768
+
+[sandbox_workspace_write]
+network_access = false
+
+[agents]
+enabled = true
+max_concurrent_threads_per_session = 3
+default_subagent_model = "gpt-6-luna"
+default_subagent_reasoning_effort = "medium"
+
+# Notion es seguimiento del desarrollo, no dependencia runtime. OAuth local.
+[mcp_servers.notion]
+url = "https://mcp.notion.com/mcp"
+required = false
+default_tools_approval_mode = "prompt"

@@ -1,0 +1,2 @@
+# Datos y migraciones
+Responsable platform_data. Lee CONTRACTS, ARCHITECTURE, BUSINESS_RULES para comercio. Migraciones numeradas, transacciones y constraints; company_id y branch_id donde aplique, FKs compuestas que impidan cruzar tenants. Roles separados, SQL parametrizado, RLS solo si contexto de conexión es fiable. Snapshots inmutables, dinero exacto, vigencias y auditoría. Seeds sintéticos, sin PII ni clínica. Probar instalación limpia, upgrade, duplicados, aislamiento y rollback/restore. No editar contratos ni workflows sin coordinación.

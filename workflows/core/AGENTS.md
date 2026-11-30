@@ -1,0 +1,2 @@
+# Entrada, contexto y buffer (WF01–04)
+Responsable automation_integrations. C01/C03/C04. Verificar origen/autenticación, ignorar ecos internos/salientes, deduplicar antes de ACK, resolver tenant de binding, normalizar IDs; serializar por conversación y buffer limitado por tiempo/tamaño. Nunca aceptar tenant por texto. Revalidar mode_revision antes de respuesta; prueba duplicados, orden, desconocido, carreras con asesor y caída del proveedor. Media se delega a workflows/media.

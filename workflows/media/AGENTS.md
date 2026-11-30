@@ -1,0 +1,2 @@
+# Multimedia y activos (WF03/WF11)
+Responsable ai_commerce. MIME/tamaño/timeout, descargar solo refs confiables; no URLs arbitrarias, no clínica/fórmulas ni documentos sensibles a IA. Audio permitido mediante transcripción oficial; imagen ambigua deriva a humano. Enviar solo activos aprobados por tenant/sede/canal/categoría. Minimizar retención; fixtures sintéticos. Pruebas archivo inválido, URL host no permitido, tamaño y fallo de transcripción.

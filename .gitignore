@@ -1,0 +1,16 @@
+# Secrets and local Compose overrides
+.env
+.env.*
+!.env.example
+compose.override.yaml
+compose.override.yml
+docker-compose.override.yml
+docker-compose.override.yaml
+secrets/
+
+# Local data and exports
+backups/
+exports/
+*.dump
+*.log
+node_modules/

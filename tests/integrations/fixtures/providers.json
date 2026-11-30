@@ -1,0 +1,45 @@
+{
+  "chatwoot_webhook": {
+    "event": "message_created", "id": 703, "account": { "id": 101 }, "inbox": { "id": 502 },
+    "conversation": { "id": 301, "inbox_id": 502 }, "sender": { "id": 601, "type": "contact" },
+    "created_at": "2026-11-29T19:00:00.000Z", "message_type": "incoming", "private": false,
+    "content_type": "text", "content": "¿Cuál es el horario de la óptica?"
+  },
+  "chatwoot_response": {
+    "kind": "response", "status": 200,
+    "body": { "id": 704, "inbox_id": 502, "conversation_id": 301, "message_type": 1, "private": false, "status": "sent" }
+  },
+  "meta_webhook": {
+    "object": "whatsapp_business_account",
+    "entry": [{
+      "id": "910000000000001",
+      "changes": [{
+        "field": "messages",
+        "value": {
+          "messaging_product": "whatsapp", "metadata": { "phone_number_id": "920000000000002" },
+          "messages": [{
+            "id": "wamid.SINTETICO", "type": "text", "from_user_id": "CO.930000000000003",
+            "timestamp": "1795978800", "text": { "body": "¿Dónde queda la sede?" }
+          }]
+        }
+      }]
+    }]
+  },
+  "openai_response": {
+    "status": 200,
+    "body": {
+      "id": "resp_sintetica", "object": "response", "status": "completed",
+      "output": [{
+        "type": "message", "role": "assistant", "status": "completed",
+        "content": [{ "type": "output_text", "text": "Consultar horario de la sede." }]
+      }]
+    }
+  },
+  "sheets_response": {
+    "status": 200,
+    "body": {
+      "range": "Servicios!A1:B3", "majorDimension": "ROWS",
+      "values": [["service_ref", "name"], ["consulta", "Consulta de optometría"], ["monturas", "Orientación de monturas"]]
+    }
+  }
+}
